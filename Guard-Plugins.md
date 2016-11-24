@@ -206,6 +206,7 @@ NOTE: some plugin authors work on their own forks instead of the forks in the Gu
 
 | Plugin | When to use |
 | ------ | ------------|
+| [guard-xcodebuild](https://github.com/rpassis/guard-xcodebuild) | run xcodebuild tests
 | [guard-xctool-test](https://github.com/siuying/guard-xctool-test) | run xctool test command on save
 | [guard-frank](https://github.com/AlexDenisov/guard-frank) |  rerun Frank-Cucumber (iOS) features
 | [guard-calabash-ios](https://github.com/AlexDenisov/guard-calabash-ios) |  return Calabash iOS Cucumber features
