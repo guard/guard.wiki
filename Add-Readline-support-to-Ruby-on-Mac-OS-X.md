@@ -9,7 +9,7 @@ If you are not using Mac OS X or are using JRuby, then you're fine.
 
 ## Option 1: Build Ruby With GNU Readline Using RVM
 
-You can use [RVM](https://rvm.io/) to build your Ruby with GNU readline support. First install the readline package with RVM:
+You can use [RVM](https://rvm.io/) to build your Ruby with GNU readline support. First, install the readline package with RVM:
 
 ```Bash
 $ rvm pkg install readline --verify-downloads 1
@@ -21,7 +21,7 @@ Then configure RVM to use the readline package by adding
 ruby_configure_flags=--with-readline-dir="$rvm_path/usr"
 ```
 
-to `~/.rvm/user/db`. Finally you need to reinstall your Ruby of choice:
+to `~/.rvm/user/db`. Finally, you need to reinstall your Ruby of choice:
 
 ```Bash
 $ rvm reinstall 2.3.1
@@ -42,7 +42,7 @@ Then configure RVM to use the Homebrew readline by adding
 ruby_configure_flags=--with-readline-dir=/usr/local/opt/readline
 ```
 
-to `~/.rvm/user/db`. Finally you need to reinstall your Ruby of choice:
+to `~/.rvm/user/db`. Finally, you need to reinstall your Ruby of choice:
 
 ```Bash
 $ rvm reinstall 1.9.3
