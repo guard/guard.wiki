@@ -1,4 +1,3 @@
-zzzzzzzzz
 
 **Intro**
 * [[Why Guard?]]
