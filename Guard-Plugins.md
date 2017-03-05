@@ -94,7 +94,7 @@ NOTE: some plugin authors work on their own forks instead of the forks in the Gu
 | [guard-shopifytheme](http://github.com/dannysmith/guard-shopifytheme) | update through Shopify theme
 | [guard-premailer](https://github.com/guard/guard-premailer) |  inline CSS in email templates
 | [guard-sprite-factory](https://github.com/guard/guard-sprite-factory) | Web Development | regenerate CSS sprites from a series of images
-| [guard-i18n-js](http://rubygems.org/gems/guard-i18n-js) | export i18n js tranlations
+| [guard-i18n-js](http://rubygems.org/gems/guard-i18n-js) | export i18n js translations
 
 ### Restarting servers/daemons/workers
 
