@@ -185,3 +185,27 @@ notification :file,
   path: '.guard_result', # Required, no default
   format: "result: %s\ntitle: %s\nmessage: %s\n" # Default: "%s\n%s\n%s\n"
 ```
+
+## Disabling notifications
+
+If you wish to disable the notifications, you can use `display_message: false`:
+
+```ruby
+# Tmux
+notification :tmux, display_message: false
+
+# Libnotify
+notification :libnotify, display_message: false
+
+# Terminal notifier
+notification :terminal_notifier, display_message: false
+
+# Terminal title
+notification :terminal_title, display_message: false
+```
+
+To disable all notifications, add the following:
+
+```ruby
+notification :off
+```
