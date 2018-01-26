@@ -26,6 +26,7 @@ Feel free to add/update entries and notes/caveats/differences.
 - [steeloverseer](https://github.com/steeloverseer/steeloverseer)
 
 #### Simple CLI tools with built-in execution:
+- [rerun](https://github.com/alexch/rerun) - written in Ruby, uses the same Listen library as Guard
 - [when-changed](https://github.com/joh/when-changed) - written in Python
 - [incron](http://inotify.aiken.cz/?section=incron&page=about&lang=en) - Linux only, root only
 - [inoticoming](http://manpages.ubuntu.com/manpages/natty/en/man1/inoticoming.1.html) - watches dirs
