@@ -25,8 +25,7 @@ $ bundle exec guard <option>
 * [-l / --latency option](#-l--latency-option) - to how long until Listen detects changes
 * [-p / --force-polling option](#-p--force-polling-option) - to force Listen to use polling mode
 * [-y / --wait-for-delay option](#-y--wait-for-delay-option) - how long Listen can wait until disk activity dies down
-* [-o / --listen-on option](#-o--listen-on-option) - to listen for events send over TCP
-
+* [-o / --listen-on option](#-o--listen-on-option) - to listen for events send over TCP (**Listen < 3.0 only**)
 
 #### `-c`/`--clear` option
 
@@ -214,7 +213,9 @@ $ bundle exec guard init -b # shortcut
 
 ### Running Guard in a VM
 
-#### `-o`/`--listen-on` option
+#### `-o`/`--listen-on` option (**Listen < 3.0 only**)
+
+**If you're using Listen >= 3.0, this option doesn't work anymore as TCP support was removed from Listen 3.0. There is a workaround that you can use if you want to listen for events in a VM and forward them to Guard that is running on your native OS: https://github.com/guard/listen/issues/258#issuecomment-222924196**
 
 Use Listen's network functionality to receive file change events from the network. This is most useful for virtual machines (e.g. Vagrant) which have problems firing native filesystem events on the guest OS.
 
