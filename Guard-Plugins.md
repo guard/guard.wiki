@@ -70,7 +70,7 @@ NOTE: some plugin authors work on their own forks instead of the forks in the Gu
 | [guard-tilt](http://github.com/boof/guard-tilt) |?
 | [guard-sass](https://github.com/guard/guard-sass) |  Recompiles Sass files to CSS
 | [guard-slim](https://github.com/guard/guard-slim) |  regenerate slim templates
-| [guard-haml](https://github.org/guard/guard-haml) | compile Haml templates to HTML
+| [guard-haml](https://github.com/guard/guard-haml) | compile Haml templates to HTML
 | [guard-less](https://rubygems.org/gems/guard-less) | compile LESS templates
 | [guard-stylus](https://github.com/TimDumol/guard-stylus) | compile Node.js Stylus CSS templates
 | [guard-erb](https://github.com/omarramos/guard-erb) | compiles erb files
