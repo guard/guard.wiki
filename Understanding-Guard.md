@@ -32,7 +32,7 @@ It means: "when `Gemfile` is DETECTED as changed, added or removed, let this plu
 For the above code to "work as expected",
 
 1. Guard has to be ALREADY watching the directory the `Gemfile` is in (although this is platform/adapter specific).
-2. The plugin has be designed to respond to the *kind* of change (modified *or* added *or* deleted)
+2. The plugin has to be designed to respond to the *kind* of change (modified *or* added *or* deleted)
 3. The plugin has to be designed to actually handle that file (and not ignore the change)
 
 Well, if it "doesn't work", how do you know what's wrong then?
