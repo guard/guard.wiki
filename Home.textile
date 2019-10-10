@@ -2,4 +2,4 @@
 
 **Guard is a command line tool to easily handle events on file system modifications.**
  
-Welcome to the Guard wiki. Please choose your topic from the sidebar on the right.
+Welcome to the Guard wiki. Please choose your topic from the sidebar on the right.d
