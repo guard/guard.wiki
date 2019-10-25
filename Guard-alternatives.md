@@ -21,7 +21,7 @@ Feel free to add/update entries and notes/caveats/differences.
 - [fsmonitor](https://www.npmjs.com/package/fsmonitor)
 
 ### Non-trivial CLI tools with built-in execution:
-- [entrproject](http://entrproject.org/)
+- [entr](http://entrproject.org/)
 - [fswatch](https://github.com/emcrisostomo/fswatch)
 - [steeloverseer](https://github.com/steeloverseer/steeloverseer)
 
