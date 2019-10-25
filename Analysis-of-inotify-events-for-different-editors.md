@@ -43,7 +43,7 @@ Watches established.
 ./ MOVED_TO script.coffee
 ```
 
-Note how there's only 1 event actually on the directory: MOVED_TO.
+Note how there's only 1 event on the file guard watches: MOVED_TO.
 
 (This is because Sublime calls rename() without deleting the file, which makes Guard think it's a new file, which calls the run_on_additions plugin method - a method many guard plugins don't implement).
 
