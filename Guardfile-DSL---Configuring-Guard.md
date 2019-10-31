@@ -328,9 +328,22 @@ The `ignore` method can be used to exclude files and directories from the set of
 used the `watch` method to monitor a directory, but you are not interested in changes happening to images, you could use
 the ignore method to exclude them.
 
-This comes in handy when you have large amounts of non-source data in you project. By default
-[`.rbx`, `.bundle`, `.DS_Store`, `.git`, `.hg` ,`.svn`, `bundle`, `log`, `tmp`, `vendor/bundle`](https://github.com/guard/listen/blob/master/lib/listen/silencer.rb#L5-L9)
-are ignored.
+This comes in handy when you have large amounts of non-source data in you project.
+
+By default:
+- the 
+[`.git`, `.svn`, `.hg`, `.rbx`, `.bundle`, `bundle`, `vendor/bundle`, `log`, `tmp`, `vendor/ruby`](https://github.com/guard/listen/blob/master/lib/listen/silencer.rb#L5-L14) directories are ignored.
+- the [`\..*\d+\.new`, `\.kate-swp`, `\.goutputstream-.{6}`,  `___jb_bak___`, `___jb_old___`, `\.sw[px]`, `\.swpx`, `^4913`, `(?:^
+   sed
+   (?:
+    [a-zA-Z0-9]{0}[A-Z]{1}[a-zA-Z0-9]{5} |
+    [a-zA-Z0-9]{1}[A-Z]{1}[a-zA-Z0-9]{4} |
+    [a-zA-Z0-9]{2}[A-Z]{1}[a-zA-Z0-9]{3} |
+    [a-zA-Z0-9]{3}[A-Z]{1}[a-zA-Z0-9]{2} |
+    [a-zA-Z0-9]{4}[A-Z]{1}[a-zA-Z0-9]{1} |
+    [a-zA-Z0-9]{5}[A-Z]{1}[a-zA-Z0-9]{0}
+   )
+  )`, `\.mutagen-temporary.*`, `\.DS_Store`, `\.tmp`, `~`](https://github.com/guard/listen/blob/master/lib/listen/silencer.rb#L20-L55) extension patterns are ignored.
 
 *NOTE: this option mostly helps when irrelevant changes are triggering guard tasks (e.g. a task starts before the editor finished saving all the files). Also, while it can reduce CPU time and increase responsiveness when using polling, instead, using `--watchdirs` is recommended for such "tuning" (e.g. large projects)*
 
