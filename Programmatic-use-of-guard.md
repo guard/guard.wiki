@@ -1,7 +1,7 @@
 You can pass a `Guardfile` content or a `Guardfile` location progammatically when calling `Guard.setup`. Available options are as follow:
 
-* `:guardfile`          - The path to a valid `Guardfile`.
-* `:guardfile_contents` - A string representing the content of a valid `Guardfile`.
+* `:guardfile` - The path to a valid `Guardfile`.
+* `:contents`  - A string representing the content of a valid `Guardfile`.
 
 Remember, without any options given, Guard will look for a `Guardfile` in your current directory and if it does not find one, it will look for it in your `$HOME` directory.
 
@@ -42,5 +42,5 @@ EOF
 
 # You can omit the call to Guard.setup, Guard.start will call Guard.setup
 # under the hood if Guard has not been setuped yet
-Guard.start(guardfile_contents: guardfile)
+Guard.start(contents: guardfile)
 ```
