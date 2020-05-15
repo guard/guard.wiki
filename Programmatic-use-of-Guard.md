@@ -1,4 +1,4 @@
-You can pass a `Guardfile` content or a `Guardfile` location progammatically when calling `Guard.setup`. Available options are as follow:
+You can pass a `Guardfile` content or a `Guardfile` location progammatically when calling `Guard.start`. Available options are as follow:
 
 * `:guardfile` - The path to a valid `Guardfile`.
 * `:contents`  - A string representing the content of a valid `Guardfile`.
@@ -11,8 +11,6 @@ Remember, without any options given, Guard will look for a `Guardfile` in your c
 require 'guard'
 require 'guard/commander' # needed because of https://github.com/guard/guard/issues/793
 
-# You can omit the call to Guard.setup, Guard.run_all will call Guard.setup
-# under the hood if Guard has not been setuped yet
 Guard.run_all group: :features
 
 # or with multiple groups
@@ -40,7 +38,5 @@ guardfile = <<-EOF
   end
 EOF
 
-# You can omit the call to Guard.setup, Guard.start will call Guard.setup
-# under the hood if Guard has not been setuped yet
 Guard.start(contents: guardfile)
 ```
