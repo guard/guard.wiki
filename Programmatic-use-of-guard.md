@@ -25,7 +25,7 @@ Specify a custom `Guardfile` path:
 require 'guard'
 require 'guard/commander' # needed because of https://github.com/guard/guard/issues/793
 
-Guard.setup(guardfile: '/path/to/Guardfile')
+Guard.start(guardfile: '/path/to/Guardfile')
 ```
 
 Start Guard and with a `Guardfile` as a string:
