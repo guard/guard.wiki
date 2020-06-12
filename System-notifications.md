@@ -136,7 +136,7 @@ notification :tmux,
   # Other options:
   default_message_color: 'black',
   success: 'colour150',
-  failure: 'colour174',
+  failed: 'colour174',
   pending: 'colour179',
 
   # Notify on all tmux clients
