@@ -12,8 +12,7 @@ Remember, without any options given, Guard will look for a `Guardfile` in your c
 ```ruby
 require 'guard/engine'
 
-engine = Guard::Engine.new
-engine.setup
+engine = Guard::Engine.new.setup
 
 engine.run_all(groups: :features)
 
@@ -26,8 +25,7 @@ Specify a custom `Guardfile` path:
 ```ruby
 require 'guard/engine'
 
-engine = Guard::Engine.new(guardfile: 'Guardfile.custom')
-engine.setup
+engine = Guard::Engine.new(guardfile: 'Guardfile.custom').setup
 
 engine.run_all(:rspec)
 ```
@@ -43,8 +41,7 @@ guardfile = <<-EOF
   end
 EOF
 
-engine = Guard::Engine.new(inline: guardfile)
-engine.setup
+engine = Guard::Engine.new(inline: guardfile).setup
 
 engine.run_all(:rspec)
 ```
