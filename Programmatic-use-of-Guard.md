@@ -18,7 +18,7 @@ engine.setup
 engine.run_all(groups: :features)
 
 # or with multiple groups
-engine.run_all(groups: [:features, :documentation])
+engine.run_all(:features, :documentation)
 ```
 
 Specify a custom `Guardfile` path:
@@ -29,7 +29,7 @@ require 'guard/engine'
 engine = Guard::Engine.new(guardfile: 'Guardfile.custom')
 engine.setup
 
-engine.run_all(plugins: :rspec)
+engine.run_all(:rspec)
 ```
 
 Start Guard and with a `Guardfile` as a string:
@@ -46,7 +46,7 @@ EOF
 engine = Guard::Engine.new(inline: guardfile)
 engine.setup
 
-engine.run_all(plugins: :rspec)
+engine.run_all(:rspec)
 ```
 
 ## Guard 2.x
