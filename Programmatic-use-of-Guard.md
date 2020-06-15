@@ -14,7 +14,7 @@ require 'guard/engine'
 
 engine = Guard::Engine.new.setup
 
-engine.run_all(groups: :features)
+engine.run_all(:features)
 
 # or with multiple groups
 engine.run_all(:features, :documentation)
