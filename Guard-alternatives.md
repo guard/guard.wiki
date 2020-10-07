@@ -33,6 +33,7 @@ Feel free to add/update entries and notes/caveats/differences.
 - [watchfile](http://swarminglogic.com/jotting/2014_02_watchfile)
 - [when_changed](https://github.com/benblamey/when_changed) - Windows only
 - [java-file-change-watcher](https://github.com/yankee42/java-file-change-watcher)
+- [watchexec](https://github.com/watchexec/watchexec) - written in Rust
 
 #### Simple watch-only scripts, no execution built in:
 - [inotifywait](https://github.com/rvoicilas/inotify-tools/wiki)
