@@ -1,4 +1,4 @@
-<img src="http://cl.ly/image/1k3o1r2Z3a0J/guard-Icon.png" alt="Guard Icon" />
+<img src="https://cdn.cnn.com/cnnnext/dam/assets/191120053137-03-milky-way-images-australia-exlarge-169.jpg" alt="Guard Icon" />
 
 **Guard is a command line tool to easily handle events on file system modifications.**
  
