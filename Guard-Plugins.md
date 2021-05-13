@@ -24,7 +24,7 @@ NOTE: some plugin authors work on their own forks instead of the forks in the Gu
 | [guard-brakeman](https://github.com/guard/guard-brakeman) |  Scans your Rails application for known security holes (CVE's)
 | [guard-rubocop](https://github.com/yujinakayama/guard-rubocop) |  Check your source files to style violations and potential problems
 | [guard-puppet](https://github.com/guard/guard-puppet) |  Helps build Puppet catalogs for deploying and managing sites and servers
-| [guard-shell](http://github.com/hawx/guard-shell) |  Runs shell commands when changes happen - also supports notifications and long -running programs
+| [guard-shell](https://github.com/sdwolfz/guard-shell) |  Runs shell commands when changes happen - also supports notifications and long -running programs
 | [guard-livereload](https://rubygems.org/gems/guard-livereload) | Reloads browser whenever web pages change
 | [guard-nanoc](http://nanoc.ws/) | rebuild Nanoc websites
 | [guard-process](https://github.com/guard/guard-process) | Manages background processes (servers, daemons)
@@ -301,7 +301,7 @@ NOTE: some plugin authors work on their own forks instead of the forks in the Gu
 | Plugin | When to use |
 | ------ | ------------|
 | [guard-bundler](https://github.com/guard/guard-bundler) | installs/updates gems when Gemfile changes
-| [guard-shell](https://github.com/guard/guard-shell) |  Runs shell commands when changes happen - also supports notifications and long -running programs
+| [guard-shell](https://github.com/sdwolfz/guard-shell) |  Runs shell commands when changes happen - also supports notifications and long -running programs
 | [guard-yield](https://github.com/guard/guard-yield) | runs any Ruby code (without the need to write a Guard plugin)
 | [guard-rake](http://github.com/rubyist/guard-rake) |  reruns a rake task when files change
 | [guard-post](http://github.com/viatropos/guard-post) |  automatically load text files into database records (Mongoid, ActiveRecord, etc.)
