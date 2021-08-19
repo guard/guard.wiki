@@ -169,7 +169,7 @@ NOTE: some plugin authors work on their own forks instead of the forks in the Gu
 | [guard-rackunit](https://github.com/neomantic/guard-rackunit) | runs Racket's RackUnit tests
 | [guard-rebar](http://github.com/andrzejsliwa/guard-rebar) | use Rebar to run Erlang tests
 | [guard-roxy](https://github.com/paxtonhare/guard-roxy) | runs Roxy unit tests (MarkLogic apps)
-| [guard-sclang](https://github.com/aspiers/guard-sclang) | runs [SuperCollider](https://supercollider.gihub.io) unit tests
+| [guard-sclang](https://github.com/aspiers/guard-sclang) | runs [SuperCollider](https://supercollider.github.io) unit tests
 
 ## Testing (JavaScript)
 
