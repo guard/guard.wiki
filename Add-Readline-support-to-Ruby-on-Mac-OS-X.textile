@@ -1,4 +1,4 @@
-#### NOTE: guard-zeus causes issues when typing into the Pry session.... 
+#### NOTE: guard-zeus causes issues when typing into the Pry session. 
 ##### See: https://github.com/guard/guard-zeus/issues/18 for a workaround
 
 # Adding Readline support to Pry
