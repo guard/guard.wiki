@@ -1,5 +1,5 @@
 #### NOTE: guard-zeus causes issues when typing into the Pry session. 
-##### See: https://github.com/guard/guard-zeus/issues/18 for a workaround
+##### See: "https://github.com/guard/guard-zeus/issues/18":https://github.com/guard/guard-zeus/issues/18 for a workaround
 
 # Adding Readline support to Pry
 
@@ -21,7 +21,7 @@ to your `Gemfile` and install it with `bundle exec`.
 
 ## Option 2: Build Ruby With GNU Readline Using RVM
 
-You can use [RVM](https://rvm.io/) to build your Ruby with GNU readline support. First, install the readline package with RVM:
+You can use "RVM":https://rvm.io to build your Ruby with GNU readline support. First, install the readline package with RVM:
 
 ```Bash
 $ rvm pkg install readline --verify-downloads 1
