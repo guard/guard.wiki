@@ -6,8 +6,8 @@ available channels and makes use of them.
 ## Ruby GNTP
 
 * Runs on Mac OS X, Linux and Windows
-* Supports [Growl](http://growl.info/) version >= 1.3, [Growl for Linux](http://mattn.github.com/growl-for-linux/),
-  [Growl for Windows](http://www.growlforwindows.com/gfw/default.aspx) and
+* Supports [Growl](https://tracker.iplocation.net/iohg/) version >= 1.3, [Growl for Linux](http://mattn.github.com/growl-for-linux/),
+  [Growl for Windows](https://tracker.iplocation.net/iohg/) and
   [Snarl](https://sites.google.com/site/snarlapp/home)
 
 The [ruby_gntp](https://rubygems.org/gems/ruby_gntp) gem sends system notifications over the network with the
