@@ -16,8 +16,8 @@ Guard 3.0 is a major update and removes a lot of API methods to reduce the API s
    * `Guard.running`, `Guard.lock`, `Guard.listener=`, `Guard.evaluator`, `Guard.reset_evaluator`, `Guard.runner`, `Guard.evaluate_guardfile`, `Guard.options`.
 1. Remove support for plugins that inherited from `Guard`.
 1. Remove `Guard::Watcher#match_guardfile?`.
-1. Remove `Guard::Evaluator#evaluate_guardfile` in favor of `Guard::Evaluator#evaluate`.
-1. Remove `Guard::Evaluator#reevaluate_guardfile` in favor of `Guard::Evaluator#reevaluate`.
+1. Remove `Guard::Guardfile::Evaluator#evaluate_guardfile` in favor of `Guard::Guardfile::Evaluator#evaluate`.
+1. Remove `Guard::Guardfile::Evaluator#reevaluate_guardfile`.
 1. Remove `Guard::Dsl.evaluate_guardfile(options)` in favor of `Guard::Guardfile::Evaluator.new(options).evaluate_guardfile`.
 1. Remove `Guard::Dsl#filter` in favor of `Guard::Dsl#ignore`.
 1. Remove `Guard::Dsl#filter!` in favor of `Guard::Dsl#ignore!`.
@@ -32,4 +32,4 @@ Guard 3.0 is a major update and removes a lot of API methods to reduce the API s
 
 ## Internal improvements
 
-1. Introduce `Guard::Engine` and move away from the singleton approach.
+1. Introduce `Guard::Engine` and move away from the singleton approach (https://github.com/guard/guard/pull/982).
