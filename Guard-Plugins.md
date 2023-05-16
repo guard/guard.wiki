@@ -226,6 +226,7 @@ NOTE: some plugin authors work on their own forks instead of the forks in the Gu
 | [guard-reek](https://github.com/gvillalta99/guard-reek) | find code smells
 | [guard-rubybeautify](https://github.com/erniebrodeur/guard-rubybeautify) | beautifies Ruby code
 | [guard-rubycritic](https://github.com/whitesmith/guard-rubycritic) | detects code smells in Ruby using Rubycritic
+| [guard-srb](https://github.com/dmitryzuev/guard-srb) | Typechecks Ruby code with [Sorbet](https://sorbet.org)
 
 ### Code Quality (Javascript)
 | Plugin | When to use |
