@@ -8,7 +8,7 @@ Steps to add an event analysis of your editor:
 4. Save the file
 5. Quit inotifywait
 
-**IMPORTANT NOTE**: Remember to watch the **directory** containing the file, not the file itself!
+**IMPORTANT NOTE**: Remember to watch the **directory** containing the file, not the file itself! 
 
 # Results
 
