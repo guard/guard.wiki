@@ -1,4 +1,4 @@
-This wiki and the Guard [README](https://github.com/guard/guard#readme) document contains a
+This wiki and the Guard [README](https://github.com/guard/guard#readme) document contain a
 lot of information, please take your time and read these instructions carefully.
 
 If you run into any trouble, you may start by [understanding how Guard works](https://github.com/guard/guard/wiki/Understanding-Guard).
