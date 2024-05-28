@@ -158,4 +158,4 @@ end
 ```
 
 [@avdi](https://github.com/avdi) has a very cool inline Guard example in his blog post
-[A Guardfile for Redis](http://avdi.org/devblog/2011/06/15/a-guardfile-for-redis).
+[A Guardfile for Redis](https://avdi.codes/a-guardfile-for-redis/).
